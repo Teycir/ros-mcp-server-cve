@@ -8,7 +8,7 @@
     "name": "robotmcp/ros-mcp-server (PyPI ros-mcp 3.1.2)",
     "upstream": "https://github.com/robotmcp/ros-mcp-server"
   },
-  "summary": "Two claimed vulnerabilities at v3.1.2, plus one held finding and one research lead. Claims: (1) path traversal in get_verified_robot_spec reads arbitrary *.yaml; (2) the streamable-http transport has no authentication, exposing publish_once/call_service/send_action_goal (ROS command publication). Held: (3) view_saved_image reads arbitrary local images; the behavior is proven, but the saved-image folder boundary is not documented, so no CVE is requested for it in the initial submission. Research lead: (4) ping_robots/connect_to_robot allow internal port-state probing; connecting to user-chosen robots is intended, so no independent SSRF CVE is claimed.",
+  "summary": "Two claimed vulnerabilities at v3.1.2, plus one conditional finding (not submitted) and one research lead. Claims: (1) path traversal in get_verified_robot_spec reads arbitrary *.yaml; (2) the streamable-http transport has no authentication, exposing publish_once/call_service/send_action_goal (ROS command publication). Conditional (not submitted): (3) view_saved_image reads arbitrary local images; the behavior is proven, but the saved-image folder boundary is not documented. The pack publishes it for review; whether to disclose it and request a CVE is VulnCheck's decision. Research lead: (4) ping_robots/connect_to_robot allow internal port-state probing; connecting to user-chosen robots is intended, so no independent SSRF CVE is claimed.",
   "affected": "Verified at v3.1.2 = main 476591ac. Per finding (every PyPI release read): ROS-MCP-01 3.0.1..3.1.2; ROS-MCP-02 3.1.0..3.1.2; ROS-MCP-03 3.0.1..3.1.2; ROS-MCP-04 3.1.0..3.1.2. Git tags before 3.0.1 not tested; 3.0.0 is not a PyPI release.",
   "fix_status": "No fix recorded; main 476591ac still affected (audit 2026-12-13).",
   "cwe": [
@@ -41,7 +41,7 @@
         "CWE-73"
       ],
       "cve": null,
-      "status": "Verified behavior 2026-12-13T19:08:12Z — security boundary requires confirmation; held from the initial CVE request",
+      "status": "Verified behavior 2026-12-13T19:08:12Z — security boundary requires confirmation; conditional, not submitted; disclosure and CVE request left to VulnCheck",
       "note": "Image-decodable files only. Intended use is re-viewing images the server saved (default ./camera/received_image.jpeg); no confinement rule is documented, so the boundary is unconfirmed."
     },
     {
@@ -78,7 +78,7 @@
     "status": "No CVE assigned."
   },
   "related_cves": [],
-  "disclosure": "Private. Vendor not yet contacted.",
+  "disclosure": "Public pack since 2026-12-13. Vendor contacted 2026-12-13T21:09:10Z. ROS-MCP-01 and ROS-MCP-03 submitted to VulnCheck (cases e95454c7-0c16-4e5a-8b4e-830080a67f0f and e89ce73e-f6b0-4241-ad14-487c5ea33ba5).",
   "status": "Unfixed at audit time; no CVE.",
   "notes": [
     "This pack predates any vendor/CNA assignment."

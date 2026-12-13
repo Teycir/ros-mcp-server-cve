@@ -36,14 +36,14 @@ live instance started with the flags from the project docs
 | 2026-12-13T20:55:35Z | Reproducer re-run; records sdist SHA256 `612c89c5…` (matches PyPI) and keeps every artifact; 8/8 checks pass | [e2e summary](evidence/e2e_20261213T205535Z_SUMMARY.json) · [sdist hash](evidence/e2e_20261213T205535Z_sdist.sha256) |
 | 2026-12-13T21:09:10Z | Vendor contact: first report email sent from Proton to the two maintainers | [email](disclosure/email_20261213T210910Z_to-maintainers.eml) |
 | 2026-12-13 | Two CVE requests submitted to VulnCheck: ROS-MCP-03 case `e89ce73e-f6b0-4241-ad14-487c5ea33ba5`, ROS-MCP-01 case `e95454c7-0c16-4e5a-8b4e-830080a67f0f` | [VulnCheck timeline](submission/vulncheck/timeline.md) |
-| — | Vendor disclosure | Not sent — see [contact log](disclosure/contact-log.md) |
+
 
 ## Vulnerabilities found
 
 | ID | Vulnerability | Severity | CVSS 3.1 | CWE | Status |
 |---|---|---|---|---|---|
 | ROS-MCP-01 | Path traversal in `get_verified_robot_spec` → arbitrary `*.yaml` read | Medium | 5.3 `CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N` | CWE-22 | Verified |
-| ROS-MCP-02 | Arbitrary local image read in `view_saved_image` → exfil to LLM | Medium | 5.3 `CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N` | CWE-73 | Conditional‡ |
+| ROS-MCP-02 | Arbitrary local image read in `view_saved_image` → exfil to LLM | Medium | 5.3 `CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N` | CWE-73 | Conditional, not submitted‡ |
 | ROS-MCP-03 | Unauthenticated HTTP transport → ROS command publication (actuation-capable) | Critical* | 9.1 `CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H` | CWE-306 | Verified |
 | ROS-MCP-04 | `ping_robots`/`connect_to_robot` internal scan + WS SSRF | — | — (not scored) | CWE-918 | Research lead† |
 
@@ -51,7 +51,7 @@ live instance started with the flags from the project docs
 
 † ROS-MCP-04 is a research lead, not an independent CVE claim: connecting to user-chosen robot addresses is intended functionality. Port-state disclosure is low impact; it is not scored here.
 
-‡ ROS-MCP-02 stays conditional: the tool's intended use is re-viewing images the server saved (default `./camera/received_image.jpeg`), but no confinement rule is documented, so the boundary needs confirmation. It is held from the initial CVE request; ROS-MCP-01 and ROS-MCP-03 are the submitted claims.
+‡ ROS-MCP-02 is conditional: the tool's intended use is re-viewing images the server saved (default `./camera/received_image.jpeg`), but no confinement rule is documented, so the boundary needs confirmation. It is not part of the two CVE requests. The pack publishes the behavior and its evidence so a reviewer can judge it. Whether to disclose it and to request a CVE is the decision of VulnCheck, not a claim made here.
 
 ## The bugs, simply
 
@@ -199,6 +199,10 @@ ROS_MCP_SRC=/path/to/ros-mcp-server python3 cve-submission/pocs/e2e_proof.py
 
 Published publicly on 2026-12-13. Vendor contacted on 2026-12-13T21:09:10Z. No CVE
 assigned. No fixed version recorded. See [disclosure/contact-log.md](disclosure/contact-log.md).
+
+ROS-MCP-01 and ROS-MCP-03 are submitted to VulnCheck as cases `e95454c7…` and
+`e89ce73e…`. ROS-MCP-02 stays conditional: the behavior and evidence are published,
+and whether to disclose it and to request a CVE is left to VulnCheck.
 
 ## Evidence
 

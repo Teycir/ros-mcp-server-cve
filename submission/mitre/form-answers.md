@@ -4,10 +4,10 @@
 - **Version:** 3.1.2 (verified). Per finding: 01 and 03 from 3.0.1; 02 and 04 from 3.1.0. Tags before 3.0.1 not tested.
 - **Vendor:** robotmcp (GitHub org)
 - **Vulnerability type (submitted claims):** Path traversal (CWE-22); Missing authentication for critical function (CWE-306)
-- **Held:** arbitrary image read in `view_saved_image` (CWE-73) — behavior proven, but the saved-image folder boundary is not documented, so it is not part of this request
+- **Conditional, not submitted:** arbitrary image read in `view_saved_image` (CWE-73) — behavior proven, but the saved-image folder boundary is not documented. It is published in the pack; disclosure and the CVE request are left to VulnCheck
 - **Not submitted:** SSRF (CWE-918) — research lead only; arbitrary robot connectivity is intended functionality
 - **Root cause (submitted):** unsanitised `robot_name` in `config_utils.load_robot_config`; FastMCP started without auth.
-- **Root cause (held/lead):** unsanitised `image_path` in `view_saved_image`; unrestricted `ip:port` in `ping_robots`/`connect_to_robot`.
+- **Root cause (conditional/lead):** unsanitised `image_path` in `view_saved_image`; unrestricted `ip:port` in `ping_robots`/`connect_to_robot`.
 - **Impact:** arbitrary `*.yaml` disclosure (type/prompts fields); unauthenticated ROS command publication to the configured rosbridge (physical motion depends on the robot's topics/controllers).
 - **Attack vector:** network (HTTP transport) or local MCP client / prompt-injected agent.
 - **Affected component (submitted):** `ros_mcp/utils/config_utils.py`, `ros_mcp/main.py`

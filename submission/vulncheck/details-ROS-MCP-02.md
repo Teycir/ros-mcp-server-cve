@@ -4,6 +4,7 @@
 - **CWE:** CWE-73
 - **Affected:** ros_mcp/tools/images.py view_saved_image
 - **Product:** robotmcp/ros-mcp-server (PyPI ros-mcp) 3.1.0..3.1.2; verified v3.1.2 (`476591ac058f58cae810cc775e50b51f8d3d757c`); tool first appears in 3.1.0
+- **Status:** conditional; not submitted. The behavior and evidence are published; whether to disclose it and request a CVE is VulnCheck's decision
 
 ## Description
 Opens caller-supplied path with PIL and returns base64 ImageContent; no base-dir check.

@@ -1,5 +1,5 @@
-bd1d4212fb92f6545ae0c6ba3ef97f4a0a6ee221f2397f2cbc7cde9e41f111e5  ./advisory.json
-9b18e91b174d17972d1322adb7ca420f7237bee2c0e776cb1a6e1e1a1b0ffc82  ./cve-submission/advisory.md
+4a4a8194d0363002b93327709fcd3c4d7144f580addd841e8df23ff7aae31464  ./advisory.json
+6fc6f5774abd47a9aa1393fdbde5f54a6236f9531135a543d8956f4d56b6c14c  ./cve-submission/advisory.md
 526effd098f5483aba3b58534fa76d1e3809e64623812493a3f721f7bf437af0  ./cve-submission/attacker-cost.md
 4d9ea1edd5858303ff8628bd97ab81ef4ff95d619397013a340f2074399f7481  ./cve-submission/attack-path-simple.md
 1eef5ebcb33fab47beb9efc170c1f8988302a44bffb479a7906a47286f053a7f  ./cve-submission/disclosures/ROS-MCP-01.md
@@ -47,13 +47,13 @@ b9d3421b1300f075e22594a1e9249144dab9cf3602024b32d0a1a5ea584e04a6  ./evidence/e2e
 970660e846d73f471ce6fe349e6a508fc2b6e6fc005aac6b45259f298f634a84  ./evidence/e2e_20261213T205535Z_unauth_initialize_raw.txt
 3d3db7017df400f88f2750858889a385141e52d3d7b92949919ccae6aecf9614  ./evidence/sdist_provenance_20261213.txt
 d95ff7e3d4d1284891aff6c7d2377b2ec8fa057ad23ec3a2231993f9b6d8d618  ./LICENSE
-1fcd7a034703f8608aaf64796677d07f2d9cdd948deab8cb2b8f01db39f5b352  ./README.md
+9f8a2aa289f304d49d3d46a91e8b08d3c4780d448b8c3ab1ff6a6b3821551bc7  ./README.md
 37e176a467822b54a4c69bddc1fbe9449bb1051548522dd525274465e16dc573  ./reproduce.sh
-70823239f9676e5779918f225b132147ebabb8efd0d14f6c3ba5763499278341  ./submission/mitre/form-answers.md
+bed4fc5aef16961162df726b445c2ca34ad2ba426f6d973b6ed5069c4d68a22f  ./submission/mitre/form-answers.md
 c96054abd362c5b4362b8ed5c11905f299a6ee2da155603411a716d13b2206ba  ./submission/mitre/ROS-MCP-01-form.md
 e85c27a845b09d8bb3c8b167698dc19b6844ebd9ba291e8c5f561c936d703633  ./submission/mitre/ROS-MCP-03-form.md
 50ea41fc68266280049aa72af823b509a032ac7dc1b99ffd8867f9aeba485fd0  ./submission/vulncheck/details-ROS-MCP-01.md
-614d24697d8ae2b5f1fef9f62541b6a6b1c4bf715e14453c2315c892a20e2c34  ./submission/vulncheck/details-ROS-MCP-02.md
+1a844980833f87fdfde7468f8590976e9671db6e5d5a4b018c7a340501fea271  ./submission/vulncheck/details-ROS-MCP-02.md
 800dfdd1bca7c1d792e3bb0c96ee0688c291c3ad504ecd2afbd1b8feecd5354e  ./submission/vulncheck/details-ROS-MCP-03.md
 2efc124a0b9e2a7f5f27821e089b5bbe426776b673771c383b1ad62bfb1c33af  ./submission/vulncheck/details-ROS-MCP-04.md
 32fa2a2e337d4b67aa4ac8f607d7ed6b580e02642216c5bb10e48f50e74eb91a  ./submission/vulncheck/submitted-ROS-MCP-01.md

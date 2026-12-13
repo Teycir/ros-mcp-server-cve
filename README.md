@@ -34,6 +34,7 @@ live instance started with the flags from the project docs
 | 2026-12-13T20:06:32Z | Full chain re-run on the unmodified `v3.1.2` tree in a clean venv (`fastmcp 2.14.7`, matches `>=2.11.3,<3`): 8/8 checks pass, real `publish` frame captured at a test rosbridge | [e2e summary](evidence/e2e_20261213T200632Z_SUMMARY.json) |
 | 2026-12-13T20:30:54Z | Fresh one-command run: `.repro/src` from the PyPI sdist, locked deps, 8/8 checks pass | [e2e summary](evidence/e2e_20261213T203054Z_SUMMARY.json) |
 | 2026-12-13T20:55:35Z | Reproducer re-run; records sdist SHA256 `612c89c5…` (matches PyPI) and keeps every artifact; 8/8 checks pass | [e2e summary](evidence/e2e_20261213T205535Z_SUMMARY.json) · [sdist hash](evidence/e2e_20261213T205535Z_sdist.sha256) |
+| 2026-12-13T21:09:10Z | Vendor contact: first report email sent from Proton to the two maintainers | [email](disclosure/email_20261213T210910Z_to-maintainers.eml) |
 | — | Vendor disclosure | Not sent — see [contact log](disclosure/contact-log.md) |
 
 ## Vulnerabilities found
@@ -135,7 +136,9 @@ ros-mcp-server-cve/
 │       ├── poc_ping_scan.py
 │       └── e2e_proof.py         # full chain incl. fake rosbridge, all findings
 ├── evidence/                 # verbatim live proof + SHA256SUMS
-├── disclosure/contact-log.md
+├── disclosure/
+│   ├── contact-log.md
+│   └── email_20261213T210910Z_to-maintainers.eml  # first contact, saved verbatim
 ├── submission/
 │   ├── mitre/form-answers.md
 │   └── vulncheck/
@@ -193,8 +196,8 @@ ROS_MCP_SRC=/path/to/ros-mcp-server python3 cve-submission/pocs/e2e_proof.py
 
 ## Disclosure status
 
-Published publicly on 2026-12-13, before vendor contact. No CVE assigned. No fixed
-version recorded. See [disclosure/contact-log.md](disclosure/contact-log.md).
+Published publicly on 2026-12-13. Vendor contacted on 2026-12-13T21:09:10Z. No CVE
+assigned. No fixed version recorded. See [disclosure/contact-log.md](disclosure/contact-log.md).
 
 ## Evidence
 

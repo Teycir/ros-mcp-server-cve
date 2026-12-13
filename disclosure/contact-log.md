@@ -5,6 +5,10 @@
 | 2026-12-13T19:08:02Z | Pack assembled from live audit (`476591ac`) | — |
 | — | Vendor contact | **Not sent** |
 | 2026-12-13 | Pack published publicly (GitHub `Teycir/ros-mcp-server-cve`) | Vendor not contacted first |
+| 2026-12-13T21:09:10Z | First contact email sent from Proton to `rohit@contoro.com` and `stefano@contoro.com` | Sent; no reply yet (Message-ID in the saved file) |
+
+Saved message: [email_20261213T210910Z_to-maintainers.eml](email_20261213T210910Z_to-maintainers.eml)
+(sha256 `60f2d19c0e4156b8b1db273e1bd8b53aefe8891eaa8d131e2db868ba7ea7c1a6`).
 
 ## Target contacts (to use)
 

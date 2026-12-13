@@ -1,0 +1,62 @@
+Transport: streamable-http -> http://0.0.0.0:9010
+
+
+╭──────────────────────────────────────────────────────────────────────────────╮
+│                                                                              │
+│                                                                              │
+│                         ▄▀▀ ▄▀█ █▀▀ ▀█▀ █▀▄▀█ █▀▀ █▀█                        │
+│                         █▀  █▀█ ▄▄█  █  █ ▀ █ █▄▄ █▀▀                        │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                FastMCP 3.4.2                                 │
+│                            https://gofastmcp.com                             │
+│                                                                              │
+│                  🖥  Server:      ros-mcp-server, 3.4.2                       │
+│                  🚀 Deploy free: https://horizon.prefect.io                  │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭──────────────────────────────────────────────────────────────────────────────╮
+│                          🎉 Update available: 4.2.9                          │
+│                      Run: pip install --upgrade fastmcp                      │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+[12/13/26 20:05:54] INFO     Starting MCP server                transport.py:304
+                             'ros-mcp-server' with transport                    
+                             'streamable-http' on                               
+                             http://0.0.0.0:9010/mcp                            
+INFO:     Started server process [95926]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:9010 (Press CTRL+C to quit)
+INFO:     127.0.0.1:37202 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42986 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42996 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:43012 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43024 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43040 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43046 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43056 - "POST /mcp HTTP/1.1" 200 OK
+[WebSocket] Connection error: [Errno 111] Connection refused
+INFO:     127.0.0.1:43058 - "DELETE /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36456 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36460 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:36476 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36490 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36510 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36512 - "DELETE /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54616 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50990 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50998 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:51004 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51014 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51030 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51034 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51046 - "DELETE /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51058 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51068 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:51084 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51098 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51110 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51124 - "DELETE /mcp HTTP/1.1" 200 OK

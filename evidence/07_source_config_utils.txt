@@ -1,0 +1,41 @@
+--- ros_mcp/utils/config_utils.py L1-40 ---
+     1	from pathlib import Path
+     2	
+     3	import yaml
+     4	
+     5	
+     6	def load_robot_config(robot_name: str, specs_dir: str) -> dict:
+     7	    """
+     8	    Load the robot configuration from a YAML file by robot name.
+     9	
+    10	    Args:
+    11	        robot_name (str): The name of the robot.
+    12	        specs_dir (str): Directory containing robot specification files.
+    13	
+    14	    Returns:
+    15	        dict: The robot configuration.
+    16	
+    17	    Raises:
+    18	        FileNotFoundError: If the YAML file does not exist.
+    19	    """
+    20	    file_path = Path(specs_dir) / f"{robot_name}.yaml"
+    21	
+    22	    if not file_path.exists():
+    23	        raise FileNotFoundError(f"Robot config file not found: {file_path}")
+    24	
+    25	    with file_path.open("r") as file:
+    26	        return yaml.safe_load(file) or {}
+    27	
+    28	
+    29	def get_verified_robot_spec_util(name: str) -> dict:
+    30	    """
+    31	    Get the verified robot specification in a more accessible format.
+    32	
+    33	    Args:
+    34	        name (str): The name of the robot.
+    35	
+    36	    Returns:
+    37	        dict: Parsed robot configuration with robot name as key.
+    38	    """
+    39	    # Resolve relative to the project root (two levels up from utils)
+    40	    specs_dir = Path(__file__).parent.parent.parent / "robot_specifications"

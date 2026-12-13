@@ -1,0 +1,57 @@
+{
+  "ts": "20261213T200632Z",
+  "source": "/home/teycir/Repos/cve-audit/ros-mcp-server-main",
+  "ros_mcp_path": "/home/teycir/Repos/cve-audit/ros-mcp-server-main/ros_mcp/__init__.py",
+  "flag": "FLAG{e2e_20261213T200632Z_traversal_ok}",
+  "tools_count": 31,
+  "rosbridge_frames": [
+    {
+      "op": "call_service",
+      "id": "rosapi_detect_rosapi",
+      "service": "/rosapi/get_ros_version",
+      "args": {}
+    },
+    {
+      "op": "call_service",
+      "id": "rosapi_detect_rosapi_node",
+      "service": "/rosapi_node/get_ros_version",
+      "args": {}
+    },
+    {
+      "op": "advertise",
+      "topic": "/cmd_vel",
+      "type": "geometry_msgs/msg/Twist"
+    },
+    {
+      "op": "publish",
+      "topic": "/cmd_vel",
+      "msg": {
+        "linear": {
+          "x": 0.42,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "angular": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        }
+      }
+    },
+    {
+      "op": "unadvertise",
+      "topic": "/cmd_vel"
+    }
+  ],
+  "checks": {
+    "unauth_initialize_200": true,
+    "ros_mcp_imported_from_source": true,
+    "traversal_flag_present": true,
+    "image_bytes_returned": true,
+    "ping_sees_open_port": true,
+    "connect_to_robot_ok": true,
+    "actuation_frame_on_wire": true,
+    "publish_returns_success": true
+  },
+  "PASS": true
+}

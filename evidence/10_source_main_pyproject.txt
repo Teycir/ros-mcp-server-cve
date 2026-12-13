@@ -1,0 +1,40 @@
+--- ros_mcp/main.py run()/transport ---
+6:import argparse
+7:import sys
+9:from fastmcp import FastMCP
+11:from ros_mcp.prompts import register_all_prompts
+12:from ros_mcp.resources import register_all_resources
+13:from ros_mcp.tools import register_all_tools
+14:from ros_mcp.utils.websocket import WebSocketManager
+17:ROSBRIDGE_IP = "127.0.0.1"  # Default is localhost. Replace with your local IP or set using the LLM.
+19:    9090  # Rosbridge default is 9090. Replace with your rosbridge port or set using the LLM.
+29:register_all_tools(mcp, ws_manager, rosbridge_ip=ROSBRIDGE_IP, rosbridge_port=ROSBRIDGE_PORT)
+45:  python -m ros_mcp.main                                    # Use stdio transport (default)
+46:  python -m ros_mcp.main --transport http --host 0.0.0.0 --port 9000
+47:  python -m ros_mcp.main --transport streamable-http --host 127.0.0.1 --port 8080
+53:        "--transport",
+56:        help="MCP transport protocol to use (default: stdio)",
+60:        "--host",
+62:        help="Host address for HTTP-based transports (default: 127.0.0.1)",
+66:        "--port",
+69:        help="Port number for HTTP-based transports (default: 9000)",
+75:def main():
+80:    # Get transport settings
+81:    mcp_transport = args.transport.lower()
+82:    mcp_host = args.host
+83:    mcp_port = args.port
+85:    if mcp_transport == "stdio":
+86:        # stdio doesn't need host/port
+87:        mcp.run(transport="stdio")
+89:    elif mcp_transport in {"http", "streamable-http"}:
+90:        # http and streamable-http both require host/port
+91:        print(f"Transport: {mcp_transport} -> http://{mcp_host}:{mcp_port}", file=sys.stderr)
+92:        mcp.run(transport=mcp_transport, host=mcp_host, port=mcp_port)
+96:            f"Unsupported MCP_TRANSPORT={mcp_transport!r}. "
+
+--- pyproject version ---
+3:version = "3.1.2"
+17:    "fastmcp>=2.11.3,<3",
+20:    "opencv-python>=4.11.0.86",
+21:    "pillow>=11.3.0",
+22:    "websocket-client>=1.8.0",

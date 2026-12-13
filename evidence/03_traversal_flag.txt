@@ -1,0 +1,1 @@
+TRAVERSAL: {"robot_config":{"../../../../../../tmp/rosmcp_secret/SECRET":{"type":"OPSEC","prompts":"FLAG{path_traversal_yaml_read}"}}}

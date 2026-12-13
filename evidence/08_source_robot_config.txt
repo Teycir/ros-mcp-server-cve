@@ -1,0 +1,61 @@
+--- ros_mcp/tools/robot_config.py L1-60 ---
+     1	"""Robot configuration tools for ROS MCP."""
+     2	
+     3	from fastmcp import FastMCP
+     4	from mcp.types import ToolAnnotations
+     5	
+     6	from ros_mcp.utils.config_utils import get_verified_robot_spec_util, get_verified_robots_list_util
+     7	from ros_mcp.utils.rosapi_types import DetectionError, RosVersion, get_distro, get_ros_version
+     8	from ros_mcp.utils.websocket import WebSocketManager
+     9	
+    10	
+    11	def register_robot_config_tools(mcp: FastMCP, ws_manager: WebSocketManager) -> None:
+    12	    """Register all robot configuration-related tools."""
+    13	
+    14	    @mcp.tool(
+    15	        description=(
+    16	            "Load specifications and usage context for a verified robot model. "
+    17	            "ONLY use if the robot model is in the verified list (use get_verified_robots_list first to check). "
+    18	            "Most robots won't have a spec - that's OK, connect directly using connect_to_robot instead."
+    19	        ),
+    20	        annotations=ToolAnnotations(
+    21	            title="Get Verified Robot Spec",
+    22	            readOnlyHint=True,
+    23	        ),
+    24	    )
+    25	    def get_verified_robot_spec(name: str) -> dict:
+    26	        """
+    27	        Load pre-defined specifications and additional context for a verified robot model.
+    28	
+    29	        This is OPTIONAL - only for a small set of pre-verified robot models stored in the repository.
+    30	        Use get_verified_robots_list() first to check if a spec exists.
+    31	        If no spec exists for your robot, simply use connect_to_robot() directly.
+    32	
+    33	        Args:
+    34	            name (str): The exact robot model name from the verified list.
+    35	
+    36	        Returns:
+    37	            dict: The robot specification with type, prompts, and additional context.
+    38	        """
+    39	        robot_config = get_verified_robot_spec_util(name)
+    40	
+    41	        if len(robot_config) > 1:
+    42	            return {
+    43	                "error": f"Multiple configurations found for robot '{name}'. Please specify a more precise name."
+    44	            }
+    45	        elif not robot_config:
+    46	            return {
+    47	                "error": f"No configuration found for robot '{name}'. Please check the name and try again. Or you can set the IP/port manually using the 'connect_to_robot' tool."
+    48	            }
+    49	        return {"robot_config": robot_config}
+    50	
+    51	    @mcp.tool(
+    52	        description=(
+    53	            "List pre-verified robot models that have specification files with usage guidance available. "
+    54	            "Use this to check if a robot model has additional context available before calling get_verified_robot_spec. "
+    55	            "If your robot is not in this list, you can still connect to it directly using connect_to_robot."
+    56	        ),
+    57	        annotations=ToolAnnotations(
+    58	            title="Get Verified Robots List",
+    59	            readOnlyHint=True,
+    60	        ),

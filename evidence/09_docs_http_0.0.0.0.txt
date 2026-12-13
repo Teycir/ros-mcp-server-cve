@@ -1,0 +1,6 @@
+--- docs/install/http-transport.md (0.0.0.0 guidance) ---
+22-The server will start listening at `http://127.0.0.1:9000/mcp`.
+23-
+24:To make it accessible from other machines on the network, use `--host 0.0.0.0`.
+25-
+26-## Configure Your AI Client

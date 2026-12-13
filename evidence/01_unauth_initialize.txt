@@ -1,0 +1,13 @@
+HTTP/1.1 200 OK
+date: Sun, 13 Dec 2026 19:07:45 GMT
+server: uvicorn
+cache-control: no-cache, no-transform
+connection: keep-alive
+content-type: text/event-stream
+mcp-session-id: 92160691bae8473f9870adceccd296b1
+x-accel-buffering: no
+transfer-encoding: chunked
+
+event: message
+data: {"jsonrpc":"2.0","id":1,"result":{"protocolVersion":"2025-06-18","capabilities":{"experimental":{},"logging":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true},"extensions":{"io.modelcontextprotocol/ui":{}}},"serverInfo":{"name":"ros-mcp-server","version":"3.4.2"}}}
+

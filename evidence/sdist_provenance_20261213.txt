@@ -1,0 +1,80 @@
+ros-mcp 3.1.2 sdist provenance
+============================================================
+Generated (UTC): 2026-12-13T20:56:06Z
+Git tag:  v3.1.2 -> 476591ac058f58cae810cc775e50b51f8d3d757c
+Upstream: https://github.com/robotmcp/ros-mcp-server
+
+PyPI metadata (https://pypi.org/pypi/ros-mcp/3.1.2/json):
+  bdist_wheel    ros_mcp-3.1.2-py3-none-any.whl
+    sha256 19030ccb03a7911bee5166e703355c2be1fe34522d8c311fdd2297b18bdd8c1f
+    uploaded 2026-09-23T23:04:47.603434Z  size 78046
+  sdist          ros_mcp-3.1.2.tar.gz
+    sha256 612c89c5567893b40f64295ffabdaf233a66506a01fe87697e439eaea742b8dc
+    uploaded 2026-09-23T23:04:48.906011Z  size 62560
+
+sdist file: ros_mcp-3.1.2.tar.gz
+  sha256 612c89c5567893b40f64295ffabdaf233a66506a01fe87697e439eaea742b8dc
+  matches PyPI record: True
+
+Git tree of 476591ac058f: 208 blobs (GitHub trees API, recursive)
+
+Source files in sdist (build artifacts excluded): 39
+  identical to commit blob: 39
+  content differs:          0
+  not in commit tree:       0
+  build artifacts skipped:  8
+
+Per file (sdist path  git blob sha1  result):
+  4144f41bcbfe909c8d9cd20d7a65db8af784aadc  MATCH          LICENSE
+  6ea98cd5b65e1e17745632de102e8bbe4bfa8d30  MATCH          MANIFEST.in
+  53a30958aa0680199106eb4b36bfdf92fed9725a  MATCH          README.md
+  5e3e631892bac3b858432207ef2a3bfe4dca7a1e  MATCH          config/__init__.py
+  90a179e5d28122b782203b58aa3eda3ec1b6f7c4  MATCH          pyproject.toml
+  84fb2730ddf759204c2f97f934bdfcd71a086a45  MATCH          robot_specifications/YOUR_ROBOT_NAME.yaml
+  e69de29bb2d1d6434b8b29ae775ad8c2e48c5391  MATCH          robot_specifications/__init__.py
+  d911e8d2783221967fc852a0a092187434402719  MATCH          robot_specifications/local_rosbridge.yaml
+  914d2544f0020c8864d9768b425293d7773519ab  MATCH          robot_specifications/unitree_go2.yaml
+  6a35217c6e2d47e056cfc9d9600163cecb3313d5  MATCH          ros_mcp/__init__.py
+  e77f6cede7df79ed89b6342b5ef00deeb038f15a  MATCH          ros_mcp/integration.py
+  304fb6c36f3730e71950379075b3e20a5da4c183  MATCH          ros_mcp/main.py
+  373b6517ab8be01b7a5d52e7ac467080a582a7a8  MATCH          ros_mcp/prompts/__init__.py
+  911faef52a901bb94d9c10d006247840dc1b995a  MATCH          ros_mcp/prompts/test_actions_tools.py
+  3dd2adda25c332ad47379c486d121c5de3b67faa  MATCH          ros_mcp/prompts/test_connection_tools.py
+  11e74060a4c3ac8c4b366c6896f37c935e9ff495  MATCH          ros_mcp/prompts/test_nodes_tools.py
+  f18e489024aabf0ec0a06def73e340b6bd750709  MATCH          ros_mcp/prompts/test_parameters_tools.py
+  af69295a11dec201dbf05eca383325a392dded45  MATCH          ros_mcp/prompts/test_server_tools.py
+  405c1ea87ff4294438ce23b2ce86b3b3ee7d4b94  MATCH          ros_mcp/prompts/test_services_tools.py
+  bf6e13550f3673c5fce27eef2eb22ef7488cdc5b  MATCH          ros_mcp/prompts/test_topics_tools.py
+  f933ca656370548494a63835f8da9ba509ec47e4  MATCH          ros_mcp/resources/__init__.py
+  6c0ffcfef16cb22cf5b2496a4e1c4a1d7b1084a5  MATCH          ros_mcp/resources/robot_specs.py
+  f661838946737e04b7f26900062af8cb1c2ac8c2  MATCH          ros_mcp/resources/ros_metadata.py
+  cfdcadc02f58f4bd8d2a5afe9511e006a603a6c1  MATCH          ros_mcp/tools/__init__.py
+  10e71bf553aeef13bc600b2c45b32931fb6478af  MATCH          ros_mcp/tools/actions.py
+  95bbd29fb0bd05e6e474787f0bb57e9409ba2459  MATCH          ros_mcp/tools/connection.py
+  acd173aa205347b226dd750fd3a1621437fe8413  MATCH          ros_mcp/tools/images.py
+  fba2c5d2679a308cedfd8ebe81319e99c26cebcc  MATCH          ros_mcp/tools/nodes.py
+  e4f9e5bf9d6b52a1db925720c313b59181551f57  MATCH          ros_mcp/tools/parameters.py
+  477289b0d553f2598a3e3b36757047f879a0e22b  MATCH          ros_mcp/tools/robot_config.py
+  b13f0d669d5ff48df75f239b37c508fa41198928  MATCH          ros_mcp/tools/services.py
+  354f0a0d1aaf128c074e303e83d18eb82e5a424d  MATCH          ros_mcp/tools/topics.py
+  292207e2ed4dae0f95e42eb24de1749033e4dd0d  MATCH          ros_mcp/utils/__init__.py
+  b45e6d6ceaf935dfdf44cf4809a215ddc0011102  MATCH          ros_mcp/utils/config_utils.py
+  e0500fb1bbc050f2c0c6a5e88e3d637a3c0ab41f  MATCH          ros_mcp/utils/network_utils.py
+  d7e85d7e95c3baadac5b7c65eb132be6bac79ba5  MATCH          ros_mcp/utils/response.py
+  582bdadc4ccec07ebdc1367df28a8c596df712e2  MATCH          ros_mcp/utils/rosapi_types.py
+  92c1e683a9462d3c712b62503658603050825ebf  MATCH          ros_mcp/utils/websocket.py
+  6bbd213bf734c348176b2e8444342d9514572d16  MATCH          server.json
+
+Build artifacts added by setuptools (not in the repo tree):
+  PKG-INFO
+  ros_mcp.egg-info/PKG-INFO
+  ros_mcp.egg-info/SOURCES.txt
+  ros_mcp.egg-info/dependency_links.txt
+  ros_mcp.egg-info/entry_points.txt
+  ros_mcp.egg-info/requires.txt
+  ros_mcp.egg-info/top_level.txt
+  setup.cfg
+
+Repo files not packaged in the sdist: 169 (docs, CI, tests)
+
+RESULT: PASS - every packaged source file is byte-identical to the v3.1.2 commit

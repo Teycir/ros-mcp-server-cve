@@ -1,0 +1,5 @@
+{"op": "call_service", "id": "rosapi_detect_rosapi", "service": "/rosapi/get_ros_version", "args": {}}
+{"op": "call_service", "id": "rosapi_detect_rosapi_node", "service": "/rosapi_node/get_ros_version", "args": {}}
+{"op": "advertise", "topic": "/cmd_vel", "type": "geometry_msgs/msg/Twist"}
+{"op": "publish", "topic": "/cmd_vel", "msg": {"linear": {"x": 0.42, "y": 0.0, "z": 0.0}, "angular": {"x": 0.0, "y": 0.0, "z": 0.0}}}
+{"op": "unadvertise", "topic": "/cmd_vel"}

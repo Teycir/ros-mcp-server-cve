@@ -35,6 +35,7 @@ live instance started with the flags from the project docs
 | 2026-12-13T20:30:54Z | Fresh one-command run: `.repro/src` from the PyPI sdist, locked deps, 8/8 checks pass | [e2e summary](evidence/e2e_20261213T203054Z_SUMMARY.json) |
 | 2026-12-13T20:55:35Z | Reproducer re-run; records sdist SHA256 `612c89c5…` (matches PyPI) and keeps every artifact; 8/8 checks pass | [e2e summary](evidence/e2e_20261213T205535Z_SUMMARY.json) · [sdist hash](evidence/e2e_20261213T205535Z_sdist.sha256) |
 | 2026-12-13T21:09:10Z | Vendor contact: first report email sent from Proton to the two maintainers | [email](disclosure/email_20261213T210910Z_to-maintainers.eml) |
+| 2026-12-13 | CVE request submitted to VulnCheck (case `e89ce73e-f6b0-4241-ad14-487c5ea33ba5`) | [VulnCheck timeline](submission/vulncheck/timeline.md) |
 | — | Vendor disclosure | Not sent — see [contact log](disclosure/contact-log.md) |
 
 ## Vulnerabilities found
